@@ -301,6 +301,15 @@
  ]
 }
 </script>
+<style>
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.vcard{background:#fff;border:1px solid var(--line);padding:26px 28px 24px;display:flex;flex-direction:column}
+.vcard .lab{font-size:12px;letter-spacing:.12em;font-weight:700;color:var(--coral-ink)}
+.vcard blockquote{font-family:var(--serif);font-size:18px;line-height:1.85;color:var(--green);margin-top:12px;letter-spacing:-0.01em}
+.vcard .vmeta{font-size:12.5px;line-height:1.7;color:var(--muted);margin-top:auto;padding-top:14px;border-top:1px solid rgba(30,86,49,.1)}
+.vmore{display:inline-block;margin-top:22px;font-size:14.5px;font-weight:700;color:var(--coral-ink)}
+@media (max-width:760px){.vgrid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -474,6 +483,31 @@
   </section>
 </main>
 
+<section class="sec" id="voices">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Voices</p>
+      <h2>다녀가신 분들이 남긴 문장</h2>
+    </div>
+    <div class="prose reveal">
+      <p>네이버 방문자 후기 가운데 상실·애도 상담으로 남겨 주신 문장을 옮겼습니다. 닉네임과 개인 정보는 지웠고, 말의 결은 그대로 두었습니다.</p>
+    </div>
+    <div class="vgrid reveal">
+      <article class="vcard">
+        <p class="lab">후기</p>
+        <blockquote>그렇지만 애도하는 시간들이 없었다면 더 큰 고통 속에서 살지는 않았을까 합니다. 상처 위에 새로이 마음에 터 하나 마련해 보실 수 있을 거예요.</blockquote>
+        <p class="vmeta">2022년 옛 후기에서 · 1년 상담 후 · 카운슬링(50분)</p>
+      </article>
+      <article class="vcard">
+        <p class="lab">후기</p>
+        <blockquote>이별 뒤에 우연히 내 마음의 크랙을 알게 되고 꾸역꾸역 살아가는 인생을 그나마 잘 살아보겠다고 발버둥치기 위해서 했던 상담이었는데, 들어주는 것만으로도 참 많이 생각이 바뀌었구나 하고 마음에 와닿습니다.</blockquote>
+        <p class="vmeta">네이버 방문자 후기 · 2023.03.02 · 17번째 방문</p>
+      </article>
+    </div>
+    <a class="vmore" href="/reviews/">상담 후기 아카이브 전체 보기 →</a>
+  </div>
+</section>
+
 <section class="cta">
   <div class="wrap">
     <p class="kicker">Booking</p>
@@ -518,6 +552,7 @@
           <a href="/grief/">상실·애도 상담</a>
           <a href="/trauma/">트라우마·위기 상담</a>
           <a href="/online/">비대면 심층 상담</a>
+          <a href="/reviews/">상담 후기</a>
           <a href="/fee/">상담 비용</a>
           <a href="/bangbae/">오시는 길</a>
           <a href="/winter-2026/">계절 리포트 2026 겨울호</a>
