@@ -569,6 +569,22 @@ section{padding:90px 8%;}
 }
 
 /* ═══════════════════════════════════════════════════
+   SEASONAL LETTER
+═══════════════════════════════════════════════════ */
+.letter{background:var(--c);text-align:center;border-top:1px solid var(--line);}
+.letter .sl{margin:0 auto 40px;max-width:560px;}
+.lcta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+.lbtn{
+  display:inline-block;font-size:.95rem;font-weight:500;letter-spacing:.02em;
+  padding:15px 32px;border:1px solid var(--g);transition:background .25s,color .25s,border-color .25s;
+}
+.lbtn-p{background:var(--g);color:var(--c);}
+.lbtn-p:hover{background:var(--gl);border-color:var(--gl);}
+.lbtn-s{background:transparent;color:var(--g);border-color:rgba(36,61,50,.35);}
+.lbtn-s:hover{background:var(--g);color:var(--c);}
+@media(max-width:500px){.lcta{flex-direction:column;}.lbtn{width:100%;}}
+
+/* ═══════════════════════════════════════════════════
    SNS
 ═══════════════════════════════════════════════════ */
 .sns{background:var(--cd);text-align:center;}
@@ -874,6 +890,7 @@ footer{
   <a href="#process"     onclick="this.closest('.drw').classList.remove('open')">상담 안내</a>
   <a href="#location"    onclick="this.closest('.drw').classList.remove('open')">오시는 길</a>
   <a href="#notices"     onclick="this.closest('.drw').classList.remove('open')">공지사항</a>
+  <a href="/winter-2026/" onclick="this.closest('.drw').classList.remove('open')">겨울호 계절 리포트</a>
   <!-- 2026-11-29 숨김: /check.html 페이지 미구현(404). 페이지 생성 시 복원. <a href="/check.html">무료 마음 체크</a> -->
   <a href="https://booking.naver.com/booking/13/bizes/824492" target="_blank" class="dk">→ 네이버 예약</a>
 </nav>
@@ -891,6 +908,7 @@ footer{
       <a href="https://booking.naver.com/booking/13/bizes/824492" target="_blank" class="bpri">첫 상담 예약하기</a>
       <a href="#process" class="bsec">상담 안내 보기</a>
     </div>
+    <p class="hbn"><a href="/winter-2026/">마음터 계절 리포트 · 2026 겨울호가 나왔습니다 →</a></p>
     <p class="hbn"><a href="#notices">12월 4일(금) 저녁 8시 · 마음터 무료특강 「AI가 못하는 상담, AI와 해 보는 상담」 →</a></p>
   </div>
   <div class="himg">
@@ -1438,6 +1456,17 @@ footer{
       <!-- ★★★ 여기까지 ★★★ -->
 
     </div>
+  </div>
+</section>
+
+<!-- ══ SEASONAL LETTER ══════════════════════════════════ -->
+<section class="letter" id="letter">
+  <p class="ey rv">Seasonal Report</p>
+  <h2 class="st rv d1">마음터 계절 리포트 · 2026 겨울호</h2>
+  <p class="sl rv d2">가을에서 겨울로 넘어가는 동안, 이 자리에서 만난 장면들을 모았습니다.<br>12월 12일 부모와 나의 거리, 12월 14일 다섯 주의 편지, 나너 설명서, 연.애.사, 그리고 특강 뒤에 남겨 주신 문장.</p>
+  <div class="lcta rv d3">
+    <a href="/winter-2026/" class="lbtn lbtn-p">겨울호 읽기</a>
+    <a href="https://forms.gle/s4ZizZm8UcLh2iM18" target="_blank" rel="noopener" class="lbtn lbtn-s">계절 리포트 구독 신청</a>
   </div>
 </section>
 
