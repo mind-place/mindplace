@@ -220,7 +220,7 @@ table.price td .sub{display:block;font-size:13px;color:var(--muted);font-weight:
 .band .faq summary::after{color:#FFB9A6}
 
 /* related */
-.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:30px}
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:30px}
 .related a{
   display:block;border:1px solid var(--line);background:#fff;padding:20px 22px;
   transition:border-color .2s,transform .2s;
