@@ -287,6 +287,15 @@ h2{
 }
 .more:hover{color:#9C2C13;border-color:#9C2C13}
 
+/* ---------- 최상단 공지 배너 ---------- */
+.noticebar{background:var(--green-d);color:#F7F3E9;border-bottom:1px solid rgba(247,243,233,.12)}
+.noticebar .wrap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 18px;padding:10px 0;text-align:center}
+.noticebar p{font-size:14.5px;line-height:1.6;font-weight:500;letter-spacing:.005em;color:rgba(247,243,233,.9)}
+.noticebar p .hl{font-weight:800;color:#F2A98C}
+.noticebar p .ph{white-space:nowrap}
+.noticebar .nb-go{flex:0 0 auto;font-size:14px;line-height:1.6;font-weight:800;letter-spacing:.02em;color:#FFFCF6;border-bottom:1px solid rgba(242,169,140,.6);padding-bottom:1px;white-space:nowrap;transition:color .2s ease,border-color .2s ease}
+.noticebar .nb-go:hover,.noticebar .nb-go:focus{color:#F2A98C;border-color:#F2A98C}
+
 /* ---------- 상단 고정 내비 ---------- */
 .top{
   position:sticky;top:0;z-index:100;
@@ -682,6 +691,12 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
   .ntl{flex:1 1 100%;order:3;font-size:16px}
   .ndt{margin-left:auto}
   .foot .links{grid-template-columns:1fr 1fr}
+  .noticebar .wrap{gap:0 12px;padding:8px 0}
+  .noticebar p{font-size:12.5px;line-height:1.6}
+  .noticebar .nb-go{font-size:12.5px}
+}
+@media(max-width:480px){
+  .noticebar p .sep{display:none}
 }
 @media(max-width:420px){
   .wrap{width:calc(100% - 36px)}
@@ -692,12 +707,19 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
   html{scroll-behavior:auto}
   .js .reveal{opacity:1;transform:none;transition:none}
 }
-@media print{.top,.drawer,.float,.btns{display:none}}
+@media print{.noticebar,.top,.drawer,.float,.btns{display:none}}
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://mind-place.co.kr/#online-counseling", "name": "해외·임산부·도서산간 비대면 심층 상담", "serviceType": "온라인 화상 심리상담 (Zoom)", "description": "해외 주재원·유학생·교민, 출산 전후이거나 거동이 불편한 분, 도서산간·원거리 거주자를 위한 50분 비대면 심리상담. Zoom 화상(카메라 켜기)을 기본으로 하며, 화면 노출이 어려운 경우에 한해 사전 합의 후 음성으로 진행합니다. 상담심리사 1급·정신보건임상심리사 정형수 원장이 직접 진행하며, 시차에 맞춘 시간을 배정합니다.", "provider": {"@id": "https://mind-place.co.kr/#organization"}, "areaServed": [{"@type": "Place", "name": "전 세계"}, {"@type": "Country", "name": "대한민국"}], "availableChannel": {"@type": "ServiceChannel", "serviceUrl": "https://mind-place.co.kr/#online", "servicePhone": "+82-2-3486-5007", "availableLanguage": ["ko"]}, "offers": {"@type": "Offer", "price": "130000", "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": "https://mind-place.co.kr/#online", "description": "2026년 12월까지 120,000원, 2027년 1월 1일부터 130,000원", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "130000", "priceCurrency": "KRW", "unitText": "1회기(50분)"}}, "hoursAvailable": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "22:00"}]}</script>
 </head>
 <body>
+
+<aside class="noticebar" aria-label="수퍼비전 모집 공지">
+  <div class="wrap">
+    <p><span class="ph">정원 3인 중 2인 신청</span> · <span class="hl ph">마지막 1자리</span> <span class="sep">-</span> <span class="ph">성인 개인상담 3인 소그룹 수퍼비전 (1/14 개강)</span></p>
+    <a class="nb-go" href="https://docs.google.com/forms/d/e/1FAIpQLSfBTlp17CoQaCycWC-lH_JtLPcjZaVEAtldHd7JpaIAVWlBVw/viewform" target="_blank" rel="noopener">자세히 신청 →</a>
+  </div>
+</aside>
 
 <header class="top">
   <div class="wrap">
