@@ -577,6 +577,9 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
 .manual .idx .no{color:#A64E32}
 .manual h2{color:#114F4E}
 .manual .lead{color:#2B3A38}
+.manual-flag{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-top:20px;padding:9px 16px 9px 10px;border:1.5px solid rgba(166,78,50,.45);background:#FFF9F0}
+.manual-flag .mf-tag{display:inline-block;font-size:14px;line-height:1.5;font-weight:800;letter-spacing:.02em;padding:3px 12px;border-radius:999px;background:#A64E32;color:#FFFCF6;white-space:nowrap}
+.manual-flag .mf-txt{font-size:15.5px;line-height:1.6;font-weight:700;color:#1F2F2C}
 .manual-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(26px,3.6vw,56px);align-items:start}
 .manual-posters{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(10px,1.5vw,18px);align-items:start}
 .manual-poster img{width:100%;height:auto;background:#fff;border:1px solid rgba(24,104,102,.16);box-shadow:0 18px 42px rgba(17,79,78,.12)}
@@ -778,10 +781,10 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
 </head>
 <body>
 
-<aside class="promoribbon" aria-label="2027 나 사용설명서 연말 예약 안내">
+<aside class="promoribbon" aria-label="2027 나 사용설명서 한시적 예약 안내">
   <div class="wrap">
-    <span class="pr-tag">7일 한정</span>
-    <p><span class="hl">12/25-12/31 예약</span> · 2027 나 사용설명서 <span class="pr-sub">(개인 17만·22만 / 2인 29만)</span></p>
+    <span class="pr-tag">(한시적)</span>
+    <p><span class="hl">12/25-12/31 신청</span> · 2027 나 사용설명서 <span class="pr-sub">12월 31일까지 신청하시면 실제 예약은 2027년 언제든 가능 · 개인 17만·22만 / 2인 29만</span></p>
     <a class="pr-go" href="#manual-2027">자세히 보기 →</a>
   </div>
 </aside>
@@ -878,13 +881,14 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
       <p class="idx"><span class="no">2027</span><span>Year-end self-inventory</span></p>
       <h2>2027 나 사용설명서</h2>
       <p class="lead">올해의 나를 덮어 두기 전에, 한 번쯤은 정확하게 읽어 보기로.</p>
+      <p class="manual-flag reveal"><span class="mf-tag">(한시적)</span><span class="mf-txt">12월 31일까지 신청하시면 실제 예약은 2027년 언제든 가능</span></p>
     </div>
 
     <div class="manual-grid">
       <div class="manual-posters reveal">
         <figure class="manual-poster">
-          <img src="/assets/2027-manual-poster.png" alt="2027 나 사용설명서 대표 포스터. 개인 기본 TCI + SCT 17만 원, 개인 심층 MMPI-2 + TCI + SCT 22만 원, 2인 동반(커플·부부) 29만 원." width="1080" height="1350" loading="lazy" decoding="async">
-          <figcaption>2027 나 사용설명서 · 대표 포스터</figcaption>
+          <img src="/assets/2027-manual-poster-charcoal.png" alt="2027 나 사용설명서 (한시적) 대표 포스터. 12월 31일까지 신청하시면 실제 예약은 2027년 언제든 가능. 개인 기본 TCI + SCT 17만 원, 개인 심층 MMPI-2 + TCI + SCT 22만 원, 2인 동반(커플·부부) 29만 원." width="1080" height="1350" loading="lazy" decoding="async">
+          <figcaption>2027 나 사용설명서 · (한시적) 대표 포스터</figcaption>
         </figure>
         <figure class="manual-poster manual-poster-card">
           <img src="/assets/2027-manual-card.png" alt="2027 나 사용설명서 안내 카드. 12월 25일 - 31일 예약, 2027년 1월 내원 일정 선택 가능." width="1080" height="1350" loading="lazy" decoding="async">
@@ -926,7 +930,7 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
 
         <dl class="manual-meta">
           <div><dt>진행</dt><dd>정형수 원장 직접 (상담심리사 1급 · 정신건강임상심리사)</dd></div>
-          <div><dt>접수</dt><dd>2026년 12월 25일 - 31일 <span class="mm-sub">2027년 1월 내원 일정 선택 가능</span></dd></div>
+          <div><dt>접수</dt><dd>2026년 12월 25일 - 31일 <span class="mm-sub">(한시적) 12월 31일까지 신청하시면 실제 예약은 2027년 언제든 가능</span></dd></div>
         </dl>
 
         <a class="btn manual-cta" href="https://m.booking.naver.com/booking/13/bizes/824492" target="_blank" rel="noopener">네이버 예약으로 신청하기</a>
