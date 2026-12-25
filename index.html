@@ -296,6 +296,16 @@ h2{
 .noticebar .nb-go{flex:0 0 auto;font-size:14px;line-height:1.6;font-weight:800;letter-spacing:.02em;color:#FFFCF6;border-bottom:1px solid rgba(242,169,140,.6);padding-bottom:1px;white-space:nowrap;transition:color .2s ease,border-color .2s ease}
 .noticebar .nb-go:hover,.noticebar .nb-go:focus{color:#F2A98C;border-color:#F2A98C}
 
+/* ---------- 2027 나 사용설명서 상단 띠 배너 ---------- */
+.promoribbon{background:#186866;color:#FFFCF6;border-bottom:1px solid rgba(255,252,246,.16)}
+.promoribbon .wrap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 16px;padding:10px 0;text-align:center}
+.promoribbon .pr-tag{flex:0 0 auto;display:inline-block;font-size:11.5px;line-height:1.5;letter-spacing:.14em;font-weight:800;padding:3px 10px;border-radius:999px;background:#A64E32;color:#FFFCF6;white-space:nowrap}
+.promoribbon p{font-size:15px;line-height:1.55;font-weight:600;letter-spacing:.005em;color:rgba(255,252,246,.95)}
+.promoribbon p .hl{font-weight:800;color:#F6C3A8}
+.promoribbon p .pr-sub{font-weight:500;color:rgba(255,252,246,.82)}
+.promoribbon .pr-go{flex:0 0 auto;font-size:14px;line-height:1.6;font-weight:800;letter-spacing:.02em;color:#FFFCF6;border-bottom:1px solid rgba(246,195,168,.65);padding-bottom:1px;white-space:nowrap;transition:color .2s ease,border-color .2s ease}
+.promoribbon .pr-go:hover,.promoribbon .pr-go:focus{color:#F6C3A8;border-color:#F6C3A8}
+
 /* ---------- 상단 고정 내비 ---------- */
 .top{
   position:sticky;top:0;z-index:100;
@@ -559,6 +569,60 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
 .nbody a{color:var(--coral-ink);font-weight:700;border-bottom:1px solid rgba(197,61,32,.4)}
 .empty-notice{padding:34px 0;text-align:center;font-size:15px;color:var(--muted-2)}
 
+/* ---------- 2027 나 사용설명서 ---------- */
+.manual{background:#FBF5EA;position:relative}
+.manual::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#186866 0%,#186866 64%,#A64E32 64%,#A64E32 100%)}
+.manual .sec-head{border-top-color:rgba(24,104,102,.25)}
+.manual .idx{color:#114F4E}
+.manual .idx .no{color:#A64E32}
+.manual h2{color:#114F4E}
+.manual .lead{color:#2B3A38}
+.manual-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(26px,3.6vw,56px);align-items:start}
+.manual-posters{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(10px,1.5vw,18px);align-items:start}
+.manual-poster img{width:100%;height:auto;background:#fff;border:1px solid rgba(24,104,102,.16);box-shadow:0 18px 42px rgba(17,79,78,.12)}
+.manual-poster figcaption{margin-top:10px;font-size:12.5px;line-height:1.6;color:rgba(17,79,78,.62);letter-spacing:.01em}
+.manual-poster-card{margin-top:clamp(20px,2.8vw,40px)}
+.manual-info{padding-top:4px}
+.manual-options{border-top:2px solid #186866}
+.manual-options li{padding:18px 0 16px;border-bottom:1px solid rgba(24,104,102,.2)}
+.mo-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.mo-no{font-family:var(--latin);font-size:15px;font-weight:700;letter-spacing:.08em;color:#A64E32}
+.mo-head h3{font-family:var(--serif);font-size:clamp(20px,1.8vw,24px);font-weight:800;letter-spacing:-.022em;color:#114F4E;line-height:1.35}
+.mo-tag{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:#186866;background:rgba(24,104,102,.09);border:1px solid rgba(24,104,102,.28);padding:2px 8px;line-height:1.6;white-space:nowrap}
+.mo-rec{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:#FFFCF6;background:#A64E32;padding:2px 8px;line-height:1.6}
+.mo-price{margin-left:auto;font-family:var(--serif);font-size:clamp(23px,2.2vw,29px);font-weight:800;letter-spacing:-.02em;color:#186866;white-space:nowrap;line-height:1.25}
+.manual-options li:last-child .mo-price{color:#A64E32}
+.mo-desc{margin-top:6px;font-size:15.5px;line-height:1.8;color:#3A4A47;letter-spacing:-.005em}
+.manual-meta{margin-top:20px;border-top:1px solid rgba(24,104,102,.24)}
+.manual-meta>div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid rgba(24,104,102,.13)}
+.manual-meta dt{font-size:12px;line-height:1.6;font-weight:800;letter-spacing:.14em;color:#A64E32;padding-top:5px}
+.manual-meta dd{font-size:16.5px;line-height:1.75;font-weight:500;color:#1F2F2C}
+.manual-meta dd .mm-sub{display:block;font-size:14.5px;font-weight:400;color:rgba(17,79,78,.68)}
+.manual-cta{display:block;text-align:center;margin-top:24px;background:#186866;border-color:#186866;color:#FFFCF6;font-size:17px;padding:19px 24px}
+.manual-cta:hover{background:#114F4E;border-color:#114F4E}
+@media(max-width:960px){
+  .manual-grid{grid-template-columns:1fr;gap:30px}
+  .manual-posters{max-width:760px}
+  .manual-info{max-width:760px}
+}
+@media(max-width:700px){
+  .promoribbon .wrap{gap:2px 8px;padding:7px 0}
+  .promoribbon p{font-size:12px;line-height:1.55}
+  .promoribbon .pr-tag{font-size:10px;padding:2px 7px}
+  .promoribbon .pr-go{font-size:12px}
+  .manual-posters{grid-template-columns:1fr;gap:18px}
+  .manual-poster-card{margin-top:0;max-width:420px}
+  .manual-options li{padding:16px 0 14px}
+  .mo-head{gap:4px 8px;padding-right:2px}
+  .mo-head h3{font-size:20px}
+  .mo-tag{font-size:11.5px;padding:2px 6px}
+  .mo-rec{font-size:10.5px;padding:2px 6px}
+  .mo-price{font-size:20px}
+  .mo-desc{font-size:15px}
+  .manual-meta dd{font-size:15.5px}
+  .manual-cta{font-size:16px;padding:17px 18px}
+}
+
 /* ---------- 계절 리포트 · 채널 ---------- */
 .letter-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,4vw,64px);align-items:start}
 .issue{background:#fff;border:1px solid var(--rule);padding:clamp(26px,3vw,38px)}
@@ -707,12 +771,20 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
   html{scroll-behavior:auto}
   .js .reveal{opacity:1;transform:none;transition:none}
 }
-@media print{.noticebar,.top,.drawer,.float,.btns{display:none}}
+@media print{.promoribbon,.noticebar,.top,.drawer,.float,.btns{display:none}}
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://mind-place.co.kr/#online-counseling", "name": "해외·임산부·도서산간 비대면 심층 상담", "serviceType": "온라인 화상 심리상담 (Zoom)", "description": "해외 주재원·유학생·교민, 출산 전후이거나 거동이 불편한 분, 도서산간·원거리 거주자를 위한 50분 비대면 심리상담. Zoom 화상(카메라 켜기)을 기본으로 하며, 화면 노출이 어려운 경우에 한해 사전 합의 후 음성으로 진행합니다. 상담심리사 1급·정신보건임상심리사 정형수 원장이 직접 진행하며, 시차에 맞춘 시간을 배정합니다.", "provider": {"@id": "https://mind-place.co.kr/#organization"}, "areaServed": [{"@type": "Place", "name": "전 세계"}, {"@type": "Country", "name": "대한민국"}], "availableChannel": {"@type": "ServiceChannel", "serviceUrl": "https://mind-place.co.kr/#online", "servicePhone": "+82-2-3486-5007", "availableLanguage": ["ko"]}, "offers": {"@type": "Offer", "price": "130000", "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": "https://mind-place.co.kr/#online", "description": "2026년 12월까지 120,000원, 2027년 1월 1일부터 130,000원", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "130000", "priceCurrency": "KRW", "unitText": "1회기(50분)"}}, "hoursAvailable": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "22:00"}]}</script>
 </head>
 <body>
+
+<aside class="promoribbon" aria-label="2027 나 사용설명서 연말 예약 안내">
+  <div class="wrap">
+    <span class="pr-tag">7일 한정</span>
+    <p><span class="hl">12/25-12/31 예약</span> · 2027 나 사용설명서 <span class="pr-sub">(개인 17만·22만 / 2인 29만)</span></p>
+    <a class="pr-go" href="#manual-2027">자세히 보기 →</a>
+  </div>
+</aside>
 
 <aside class="noticebar" aria-label="수퍼비전 모집 공지">
   <div class="wrap">
@@ -795,6 +867,70 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
       <div><b>상담심리사 1급</b><span>정신보건임상심리사</span></div>
       <div><b>사당역 5분</b><span>이수역·방배역 도보권</span></div>
       <div><b>월~토 10 - 22시</b><span>일요일 휴무, 예약제</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 연말 자기점검 · 2027 나 사용설명서 ════════════ -->
+<section class="sec manual" id="manual-2027">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="idx"><span class="no">2027</span><span>Year-end self-inventory</span></p>
+      <h2>2027 나 사용설명서</h2>
+      <p class="lead">올해의 나를 덮어 두기 전에, 한 번쯤은 정확하게 읽어 보기로.</p>
+    </div>
+
+    <div class="manual-grid">
+      <div class="manual-posters reveal">
+        <figure class="manual-poster">
+          <img src="/assets/2027-manual-poster.png" alt="2027 나 사용설명서 대표 포스터. 개인 기본 TCI + SCT 17만 원, 개인 심층 MMPI-2 + TCI + SCT 22만 원, 2인 동반(커플·부부) 29만 원." width="1080" height="1350" loading="lazy" decoding="async">
+          <figcaption>2027 나 사용설명서 · 대표 포스터</figcaption>
+        </figure>
+        <figure class="manual-poster manual-poster-card">
+          <img src="/assets/2027-manual-card.png" alt="2027 나 사용설명서 안내 카드. 12월 25일 - 31일 예약, 2027년 1월 내원 일정 선택 가능." width="1080" height="1350" loading="lazy" decoding="async">
+          <figcaption>리넨 노트 카드 · 12.25 - 12.31 예약</figcaption>
+        </figure>
+      </div>
+
+      <div class="manual-info reveal">
+        <ul class="manual-options">
+          <li>
+            <div class="mo-head">
+              <span class="mo-no">01</span>
+              <h3>개인 기본</h3>
+              <span class="mo-tag">TCI + SCT</span>
+              <span class="mo-price">170,000원</span>
+            </div>
+            <p class="mo-desc">온라인 사전검사 + 원장 직접 해석 50분 · 보고서 미포함</p>
+          </li>
+          <li>
+            <div class="mo-head">
+              <span class="mo-no">02</span>
+              <h3>개인 심층</h3>
+              <span class="mo-tag">MMPI-2 + TCI + SCT</span>
+              <span class="mo-rec">추천</span>
+              <span class="mo-price">220,000원</span>
+            </div>
+            <p class="mo-desc">온라인 사전검사 + 원장 직접 해석 50분 + 서면 보고서</p>
+          </li>
+          <li>
+            <div class="mo-head">
+              <span class="mo-no">03</span>
+              <h3>2인 동반</h3>
+              <span class="mo-tag">커플·부부</span>
+              <span class="mo-price">290,000원</span>
+            </div>
+            <p class="mo-desc">TCI + SCT 각자 실시 + 동반 해석 100분</p>
+          </li>
+        </ul>
+
+        <dl class="manual-meta">
+          <div><dt>진행</dt><dd>정형수 원장 직접 (상담심리사 1급 · 정신건강임상심리사)</dd></div>
+          <div><dt>접수</dt><dd>2026년 12월 25일 - 31일 <span class="mm-sub">2027년 1월 내원 일정 선택 가능</span></dd></div>
+        </dl>
+
+        <a class="btn manual-cta" href="https://m.booking.naver.com/booking/13/bizes/824492" target="_blank" rel="noopener">네이버 예약으로 신청하기</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1261,6 +1397,7 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
           <p><b>리플렛</b> <a href="assets/leaflet_1204.jpg" target="_blank" onclick="event.stopPropagation()">리플렛 이미지 보기 →</a></p>
         </div>
       </div>
+      <!-- 내림(2026-12-25): 「나너 설명서」 종료 · 「2027 나 사용설명서」(#manual-2027)로 교체
       <div class="nr has-body" onclick="toggleNotice(this)" tabindex="0" role="button" aria-expanded="false">
         <div class="nmain">
           <span class="ntg tn">이벤트</span>
@@ -1278,6 +1415,7 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
           <p>검사는 진단이 아니며, 결과는 두 분이 동의하신 범위에서만 함께 해석합니다.</p>
         </div>
       </div>
+      -->
       <div class="nr has-body" onclick="toggleNotice(this)" tabindex="0" role="button" aria-expanded="false">
         <div class="nmain">
           <span class="ntg tn">공지</span>
@@ -1353,7 +1491,7 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
       <article class="issue reveal">
         <p class="kicker">2026 겨울호</p>
         <h3>마음터 계절 리포트</h3>
-        <p>가을에서 겨울로 건너오는 동안 이 자리에서 만난 장면들을 모았습니다. 12월 12일 부모와 나의 거리, 12월 14일 다섯 주의 편지, 나너 설명서, 연.애.사, 그리고 특강 뒤에 남겨 주신 문장.</p>
+        <p>가을에서 겨울로 건너오는 동안 이 자리에서 만난 장면들을 모았습니다. 12월 12일 부모와 나의 거리, 12월 14일 다섯 주의 편지, 연.애.사, 그리고 특강 뒤에 남겨 주신 문장.</p>
         <div class="btns">
           <a class="btn" href="/winter-2026/">겨울호 읽기</a>
           <a class="btn ghost" href="https://forms.gle/s4ZizZm8UcLh2iM18" target="_blank" rel="noopener">구독 신청</a>
