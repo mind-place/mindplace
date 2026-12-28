@@ -422,31 +422,65 @@ h2{
 .note-line b{color:var(--green);font-weight:700}
 .note-line a{color:var(--coral-ink);font-weight:700;border-bottom:1px solid rgba(197,61,32,.35)}
 
-/* ---------- 원장 ---------- */
-.director{background:var(--green);color:#F7F3E9}
+/* ---------- 전문가 소개 ---------- */
+.director{
+  background:var(--green);color:#F7F3E9;position:relative;overflow:hidden;
+  background-image:radial-gradient(85% 60% at 92% -6%,rgba(238,106,77,.16),transparent 62%),radial-gradient(60% 46% at 0% 102%,rgba(247,243,233,.07),transparent 68%);
+}
 .director .sec-head{border-top-color:rgba(247,243,233,.26)}
 .director .idx{color:rgba(247,243,233,.82)}
 .director .idx .no{color:#E8A184}
 .director h2{color:#FFFCF6}
 .director .lead{color:rgba(247,243,233,.88)}
-.dir-grid{display:grid;grid-template-columns:308px minmax(0,1fr);gap:clamp(26px,4.2vw,64px);align-items:start}
-.dir-fig img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
-.dir-fig figcaption{margin-top:14px;padding-top:12px;border-top:1px solid rgba(247,243,233,.22);font-size:14px;line-height:1.72;color:rgba(247,243,233,.74)}
-.dir-fig figcaption b{display:block;font-family:var(--serif);font-size:19px;font-weight:800;color:#FFFCF6;margin-bottom:4px;letter-spacing:-.02em}
+.dir-intro{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(26px,4vw,60px);align-items:end;margin-bottom:clamp(30px,3.6vw,52px)}
+.dir-intro .sec-head{margin-bottom:0}
 .dir-quote{
-  font-family:var(--serif);font-weight:700;font-size:clamp(20px,2vw,27px);line-height:1.64;
-  color:#FFFCF6;letter-spacing:-.022em;border-left:2px solid var(--coral);padding-left:clamp(16px,2vw,24px);
+  font-family:var(--serif);font-weight:700;font-size:clamp(19px,1.9vw,26px);line-height:1.62;
+  color:#FFFCF6;letter-spacing:-.022em;border-left:2px solid var(--coral);padding-left:clamp(16px,1.9vw,24px);
 }
-.dir-body{margin-top:26px;font-size:17.5px;line-height:1.95;color:rgba(247,243,233,.9);max-width:58ch}
-.dir-body p+p{margin-top:14px}
-.cred{
-  display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(18px,3vw,44px);
-  margin-top:30px;border-top:1px solid rgba(247,243,233,.24);
+.dir-quote cite{display:block;margin-top:12px;font-family:var(--sans);font-style:normal;font-size:13.5px;font-weight:700;letter-spacing:.08em;color:#E8A184}
+.ex-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.7vw,22px);align-items:stretch}
+.ex-card{
+  display:flex;flex-direction:column;background:#FFFCF6;color:var(--ink);
+  border:1px solid rgba(247,243,233,.16);box-shadow:0 22px 44px rgba(8,32,18,.2);
+  transition:box-shadow .28s ease,border-color .28s ease;
 }
-.cred li{padding:16px 0;border-bottom:1px solid rgba(247,243,233,.14);font-size:15.5px;line-height:1.7;color:rgba(247,243,233,.88)}
-.cred b{display:block;font-size:11.5px;letter-spacing:.18em;font-weight:800;color:#E8A184;margin-bottom:5px}
+.ex-card:hover{box-shadow:0 28px 54px rgba(8,32,18,.3);border-color:rgba(247,243,233,.36)}
+.ex-photo{margin:0;background:var(--paper-3);overflow:hidden}
+.ex-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top center;display:block}
+.ex-info{flex:1;padding:clamp(22px,2vw,30px) clamp(20px,1.9vw,28px) 6px}
+.ex-name{
+  font-family:var(--serif);font-weight:800;font-size:clamp(25px,2.2vw,31px);line-height:1.24;
+  letter-spacing:-.03em;color:var(--green);
+}
+.ex-role{margin-top:6px;font-size:13.5px;line-height:1.6;font-weight:800;letter-spacing:.04em;color:var(--coral-ink)}
+.ex-spec{margin-top:18px;border-top:1px solid var(--rule)}
+.ex-spec>div{padding:15px 0 13px;border-bottom:1px solid var(--rule-soft)}
+.ex-spec>div:last-child{border-bottom:0;padding-bottom:4px}
+.ex-spec dt{font-size:12px;line-height:1.6;font-weight:800;letter-spacing:.14em;color:var(--coral-ink)}
+.ex-spec dd{margin-top:7px}
+.ex-spec dd li{position:relative;padding-left:13px;font-size:15.5px;line-height:1.72;letter-spacing:-.01em;color:var(--ink-2)}
+.ex-spec dd li+li{margin-top:4px}
+.ex-spec dd li::before{content:"";position:absolute;left:0;top:.72em;width:4px;height:4px;background:var(--coral)}
+.ex-actions{
+  margin-top:auto;display:flex;flex-direction:column;gap:8px;
+  padding:16px clamp(20px,1.9vw,28px) clamp(20px,1.9vw,26px);
+  border-top:1px solid var(--rule-soft);background:var(--paper-2);
+}
+.ex-btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 16px;font-size:15px;line-height:1.4;font-weight:800;letter-spacing:.02em;text-align:center;
+  transition:background .22s ease,border-color .22s ease,color .22s ease;
+}
+.ex-btn .ar{font-weight:700;transition:transform .22s ease}
+.ex-btn:hover .ar{transform:translateX(3px)}
+.ex-btn.pri{background:var(--green);border:1px solid var(--green);color:#FFFCF6}
+.ex-btn.pri:hover{background:var(--green-m);border-color:var(--green-m)}
+.ex-btn.sec{background:transparent;border:1px solid rgba(197,61,32,.4);color:var(--coral-ink)}
+.ex-btn.sec:hover{background:rgba(238,106,77,.1);border-color:var(--coral-ink)}
+.ex-btn:focus-visible{outline:2px solid var(--coral-ink);outline-offset:3px}
 .press-line{
-  display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:26px;padding:16px 20px;
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:clamp(24px,2.8vw,36px);padding:16px 20px;
   border:1px solid rgba(247,243,233,.22);border-left:2px solid var(--coral);
   color:#F7F3E9;text-decoration:none;transition:background .2s,border-color .2s;
 }
@@ -454,12 +488,6 @@ h2{
 .press-line .pl-k{font-size:11.5px;letter-spacing:.18em;font-weight:800;color:#E8A184}
 .press-line .pl-t{font-family:var(--serif);font-size:17px;font-weight:700;line-height:1.55;letter-spacing:-.01em;color:#FFFCF6}
 .press-line .pl-m{font-size:13.5px;line-height:1.6;color:rgba(247,243,233,.62)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:38px;border-top:1px solid rgba(247,243,233,.24)}
-.stats div{padding:24px 20px 0 0;border-right:1px solid rgba(247,243,233,.14)}
-.stats div:last-child{border-right:0}
-.stats b{font-family:var(--serif);font-size:clamp(32px,3.6vw,48px);font-weight:800;color:#FFFCF6;letter-spacing:-.03em;line-height:1.1}
-.stats b small{font-size:.42em;font-weight:700;letter-spacing:0;margin-left:4px;color:#E8A184}
-.stats span{display:block;margin-top:8px;font-size:14px;line-height:1.7;color:rgba(247,243,233,.7)}
 
 /* ---------- 공간 · 오시는 길 ---------- */
 .space-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,20px)}
@@ -775,13 +803,11 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
   .facts div:nth-child(3){border-left:0;padding-left:0}
   .facts div:nth-child(3),.facts div:nth-child(4){border-top:1px solid rgba(247,243,233,.14)}
   .grid-cards{grid-template-columns:1fr 1fr}
-  .dir-grid{grid-template-columns:1fr;gap:30px}
-  .dir-fig{max-width:340px}
-  .dir-fig img{aspect-ratio:4/5}
+  .dir-intro{grid-template-columns:1fr;gap:24px;align-items:start}
+  .dir-quote{max-width:44ch}
+  .ex-grid{grid-template-columns:minmax(0,460px);justify-content:center;gap:22px}
+  .ex-card{width:100%}
   .loc-grid,.on-grid,.two-col,.letter-grid{grid-template-columns:1fr;gap:34px}
-  .stats{grid-template-columns:1fr 1fr}
-  .stats div{border-right:1px solid rgba(247,243,233,.14);padding-bottom:18px}
-  .stats div:nth-child(2n){border-right:0;padding-right:0}
   .space-pair{grid-template-columns:1fr 1fr}
   .foot-top{grid-template-columns:1fr}
   .float{padding:11px 15px}
@@ -803,11 +829,10 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
   .grid-cards{grid-template-columns:1fr}
   .gcard{padding:24px 22px}
   .gcard h3{font-size:20px}
-  .dir-quote{font-size:19.5px}
-  .dir-body{font-size:16.5px}
-  .cred{grid-template-columns:1fr;gap:0}
-  .stats{grid-template-columns:1fr;border-top:1px solid rgba(247,243,233,.24)}
-  .stats div{border-right:0;border-bottom:1px solid rgba(247,243,233,.14);padding:18px 0}
+  .dir-intro{gap:20px}
+  .dir-quote{font-size:19px;line-height:1.6}
+  .ex-grid{gap:18px}
+  .ex-spec dd li{font-size:15px}
   .loc>div{grid-template-columns:76px minmax(0,1fr);gap:12px}
   .loc dd{font-size:16px}
   .stations{grid-template-columns:1fr}
@@ -883,7 +908,7 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
             <a class="all" href="#services">분야 전체 보기 →</a>
           </div>
         </li>
-        <li><a href="#director">원장 소개</a></li>
+        <li><a href="#director">전문가 소개</a></li>
         <li><a href="#process">상담 안내</a></li>
         <li><a href="#assessment">심리검사</a></li>
         <li><a href="#location">오시는 길</a></li>
@@ -904,7 +929,7 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
   <a href="/isolation/">고립·은둔 청년과 가족</a>
   <a href="/online/">해외·비대면 심층</a>
   <p class="grp">안내</p>
-  <a href="#director">원장 소개</a>
+  <a href="#director">전문가 소개</a>
   <a href="#process">상담 안내</a>
   <a href="#assessment">심리검사(심리평가)</a>
   <a href="#location">오시는 길</a>
@@ -1077,47 +1102,144 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
   </div>
 </section>
 
-<!-- ══ 02 원장 ══════════════════════════════════════ -->
+<!-- ══ 02 전문가 소개 ════════════════════════════════ -->
 <section class="sec director" id="director">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="idx"><span class="no">02</span><span>The director</span></p>
-      <h2>원장 소개</h2>
-      <p class="lead">상담은 기술보다 태도에서 시작한다고 믿습니다. 그 자리를 오래 지켜 왔습니다.</p>
-    </div>
-
-    <div class="dir-grid">
-      <figure class="dir-fig reveal">
-        <img src="/assets/img/director.jpg" alt="마음터심리상담센터 정형수 원장" width="1093" height="1472" loading="lazy" decoding="async">
-        <figcaption><b>정형수</b>원장 / 상담심리사 1급 · 정신보건임상심리사</figcaption>
-      </figure>
-
-      <div class="reveal">
-        <blockquote class="dir-quote">사람의 이야기 안에 머물며,<br>그 안의 빛을 함께 찾아왔습니다.</blockquote>
-        <div class="dir-body">
-          <p>정형수 원장은 상담심리사 1급과 정신보건임상심리사로, 고립·은둔, 우울과 불안, 트라우마와 범죄피해, 상실과 애도, 커플·부부 상담을 주력으로 해 왔습니다. 증상의 표면이 아니라 그 아래에 있는 이야기에 주목하며, 증상이 잦아드는 것을 넘어 삶의 자리가 달라지는 변화를 함께 만들어 갑니다.</p>
-          <p>대학과 대학원에서 상담을 가르치고 수련생을 슈퍼비전해 온 경험이 상담 자리에도 그대로 이어집니다. 속도는 내담자가 정하고, 원장은 그 속도에 맞춰 옆에 앉습니다.</p>
-          <p>2026년 12월에는 서울보호관찰소 특별보호관찰위원으로 위촉되었습니다. 상담을 통한 범죄자 선도와 지역사회의 범죄예방 활동에 함께하고 있습니다.</p>
-        </div>
-        <ul class="cred">
-          <li><b>자격</b>상담심리사 1급(한국상담심리학회) · 정신보건임상심리사</li>
-          <li><b>학력</b>고려대학교 임상 및 상담심리 대학원 석사·박사</li>
-          <li><b>위촉</b>서울보호관찰소 특별보호관찰위원 (2026.12.~2028.12.)</li>
-          <li><b>주력</b>커플·부부·가족 · 트라우마·범죄피해 · 애도 · 우울·불안 · 고립·은둔</li>
-          <li><b>진행</b>대면 상담 · Zoom 비대면 심층 상담 · 수련생 수퍼비전</li>
-        </ul>
-        <a class="press-line reveal" href="https://asinweek.com/article/505" target="_blank" rel="noopener noreferrer">
-          <span class="pl-k">언론 인터뷰</span>
-          <span class="pl-t">11년째 사당동 골목을 지키는 항구, 마음터심리상담센터</span>
-          <span class="pl-m">아신위크 · 2026.12.11 · 기사 읽기 →</span>
-        </a>
-        <div class="stats">
-          <div><b>임상<small>·수퍼비전</small></b><span>개인·커플·가족 상담, 대학·대학원 강의</span></div>
-          <div><b>1<small>급</small></b><span>상담심리사 · 정신보건임상심리사</span></div>
-          <div><b>석·박사</b><span>고려대 임상 및 상담심리</span></div>
-        </div>
+    <div class="dir-intro reveal">
+      <div class="sec-head">
+        <p class="idx"><span class="no">02</span><span>The experts</span></p>
+        <h2>전문가 소개</h2>
+        <p class="lead">상담은 기술보다 태도에서 시작한다고 믿습니다. 같은 태도를 나눈 세 사람이 그 자리를 함께 지킵니다.</p>
       </div>
+      <blockquote class="dir-quote">
+        <p>사람의 이야기 안에 머물며,<br>그 안의 빛을 함께 찾아왔습니다.</p>
+        <cite>정형수 원장</cite>
+      </blockquote>
     </div>
+
+    <div class="ex-grid">
+      <article class="ex-card reveal">
+        <figure class="ex-photo">
+          <img src="/assets/img/profile-jung.jpg" alt="마음터심리상담센터 정형수 대표원장 프로필" width="864" height="1152" loading="lazy" decoding="async">
+        </figure>
+        <div class="ex-info">
+          <h3 class="ex-name">정형수</h3>
+          <p class="ex-role">대표원장 · 상담심리학 박사</p>
+          <dl class="ex-spec">
+            <div>
+              <dt>학력</dt>
+              <dd><ul>
+                <li>고려대학교 심리학과 학사</li>
+                <li>고려대학교 일반대학원 임상 및 상담심리 석사</li>
+                <li>고려대학교 일반대학원 상담심리 박사</li>
+              </ul></dd>
+            </div>
+            <div>
+              <dt>자격</dt>
+              <dd><ul>
+                <li>한국상담심리학회 상담심리사 1급(제583호&nbsp;·&nbsp;수련감독)</li>
+                <li>보건복지부 정신건강임상심리사 2급</li>
+                <li>여성가족부 청소년상담사 2급</li>
+              </ul></dd>
+            </div>
+            <div>
+              <dt>전문가 경력</dt>
+              <dd><ul>
+                <li>마음터심리상담센터 대표원장</li>
+                <li>대학·대학원 강의 및 수련생 수퍼비전</li>
+                <li>커플·부부·트라우마·범죄피해·애도·고립·은둔 상담</li>
+                <li>「인간 이해의 심리학」(학지사) 공저</li>
+              </ul></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="ex-actions">
+          <a class="ex-btn pri" href="https://asinweek.com/article/505" target="_blank" rel="noopener noreferrer">더 알아보기 <span class="ar" aria-hidden="true">↗</span></a>
+          <a class="ex-btn sec" href="/reviews/">상담후기 보러가기 <span class="ar" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="ex-card reveal">
+        <figure class="ex-photo">
+          <img src="/assets/img/profile-lee.jpg" alt="마음터심리상담센터 이채연 상담심리전문가 프로필" width="864" height="1152" loading="lazy" decoding="async">
+        </figure>
+        <div class="ex-info">
+          <h3 class="ex-name">이채연</h3>
+          <p class="ex-role">상담심리전문가 · 교육학 박사</p>
+          <dl class="ex-spec">
+            <div>
+              <dt>학력</dt>
+              <dd><ul>
+                <li>고려대학교 교육학 박사</li>
+              </ul></dd>
+            </div>
+            <div>
+              <dt>자격</dt>
+              <dd><ul>
+                <li>한국상담심리학회 상담심리사 1급</li>
+              </ul></dd>
+            </div>
+            <div>
+              <dt>전문가 경력</dt>
+              <dd><ul>
+                <li>마음터심리상담센터 상담심리전문가</li>
+                <li>대학상담센터·서울시 청년활동지원 사업 개인상담 및 코칭 프로그램 운영</li>
+                <li>청소년·성인 개인상담</li>
+                <li>상담 관련 강의·상담자 교육</li>
+              </ul></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="ex-actions">
+          <a class="ex-btn pri" href="https://blog.naver.com/mindplace-center/223326389447" target="_blank" rel="noopener noreferrer">더 알아보기 <span class="ar" aria-hidden="true">↗</span></a>
+          <a class="ex-btn sec" href="/reviews/">상담후기 보러가기 <span class="ar" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="ex-card reveal">
+        <figure class="ex-photo">
+          <img src="/assets/img/profile-kim.jpg" alt="마음터심리상담센터 김선옥 상담심리사 프로필" width="864" height="1152" loading="lazy" decoding="async">
+        </figure>
+        <div class="ex-info">
+          <h3 class="ex-name">김선옥</h3>
+          <p class="ex-role">상담심리사 2급</p>
+          <dl class="ex-spec">
+            <div>
+              <dt>학력</dt>
+              <dd><ul>
+                <li>광운대학교 상담심리치료 석사</li>
+              </ul></dd>
+            </div>
+            <div>
+              <dt>자격</dt>
+              <dd><ul>
+                <li>한국상담심리학회 상담심리사 2급</li>
+                <li>한국산업인력공단 청소년상담사 3급</li>
+              </ul></dd>
+            </div>
+            <div>
+              <dt>전문가 경력</dt>
+              <dd><ul>
+                <li>마음터심리상담센터 상담심리사</li>
+                <li>학교 부적응 및 보호관찰 대상 청소년 상담</li>
+                <li>건설현장 근로자·감독관 안전심리상담</li>
+                <li>청소년·성인 개인상담</li>
+              </ul></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="ex-actions">
+          <a class="ex-btn pri" href="https://blog.naver.com/mindplace-center/224325765735" target="_blank" rel="noopener noreferrer">더 알아보기 <span class="ar" aria-hidden="true">↗</span></a>
+          <a class="ex-btn sec" href="/reviews/">상담후기 보러가기 <span class="ar" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+
+    <a class="press-line reveal" href="https://asinweek.com/article/505" target="_blank" rel="noopener noreferrer">
+      <span class="pl-k">언론 인터뷰</span>
+      <span class="pl-t">11년째 사당동 골목을 지키는 항구, 마음터심리상담센터</span>
+      <span class="pl-m">아신위크 · 2026.12.11 · 기사 읽기 →</span>
+    </a>
   </div>
 </section>
 
