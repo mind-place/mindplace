@@ -439,7 +439,7 @@ h2{
   color:#FFFCF6;letter-spacing:-.022em;border-left:2px solid var(--coral);padding-left:clamp(16px,1.9vw,24px);
 }
 .dir-quote cite{display:block;margin-top:12px;font-family:var(--sans);font-style:normal;font-size:13.5px;font-weight:700;letter-spacing:.08em;color:#E8A184}
-.ex-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.7vw,22px);align-items:stretch}
+.ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,26px);align-items:stretch;max-width:920px;margin-inline:auto}
 .ex-card{
   display:flex;flex-direction:column;background:#FFFCF6;color:var(--ink);
   border:1px solid rgba(247,243,233,.16);box-shadow:0 22px 44px rgba(8,32,18,.2);
@@ -805,13 +805,15 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
   .grid-cards{grid-template-columns:1fr 1fr}
   .dir-intro{grid-template-columns:1fr;gap:24px;align-items:start}
   .dir-quote{max-width:44ch}
-  .ex-grid{grid-template-columns:minmax(0,460px);justify-content:center;gap:22px}
-  .ex-card{width:100%}
   .loc-grid,.on-grid,.two-col,.letter-grid{grid-template-columns:1fr;gap:34px}
   .space-pair{grid-template-columns:1fr 1fr}
   .foot-top{grid-template-columns:1fr}
   .float{padding:11px 15px}
   .float small{display:none}
+}
+@media(max-width:768px){
+  .ex-grid{grid-template-columns:minmax(0,460px);justify-content:center;gap:22px}
+  .ex-card{width:100%}
 }
 @media(max-width:700px){
   body{font-size:17.5px;line-height:1.86}
@@ -1109,7 +1111,7 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
       <div class="sec-head">
         <p class="idx"><span class="no">02</span><span>The experts</span></p>
         <h2>전문가 소개</h2>
-        <p class="lead">상담은 기술보다 태도에서 시작한다고 믿습니다. 같은 태도를 나눈 세 사람이 그 자리를 함께 지킵니다.</p>
+        <p class="lead">상담은 기술보다 태도에서 시작한다고 믿습니다. 같은 태도를 나눈 네 사람이 그 자리를 함께 지킵니다.</p>
       </div>
       <blockquote class="dir-quote">
         <p>사람의 이야기 안에 머물며,<br>그 안의 빛을 함께 찾아왔습니다.</p>
@@ -1155,6 +1157,45 @@ table.price td .sub{display:block;font-family:var(--sans);font-size:13.5px;font-
         </div>
         <div class="ex-actions">
           <a class="ex-btn pri" href="https://asinweek.com/article/505" target="_blank" rel="noopener noreferrer">더 알아보기 <span class="ar" aria-hidden="true">↗</span></a>
+          <a class="ex-btn sec" href="/reviews/">상담후기 보러가기 <span class="ar" aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="ex-card reveal">
+        <figure class="ex-photo">
+          <img src="/assets/img/profile-ji.jpg" alt="마음터심리상담센터 지연경 임상심리전문가 프로필" width="864" height="1152" loading="lazy" decoding="async">
+        </figure>
+        <div class="ex-info">
+          <h3 class="ex-name">지연경</h3>
+          <p class="ex-role">심리검사(심리평가) 전담 · 임상심리전문가</p>
+          <dl class="ex-spec">
+            <div>
+              <dt>학력</dt>
+              <dd><ul>
+                <li>교육심리학 학사(심화전공 상담학)</li>
+                <li>대학원 임상 및 상담심리학 전공</li>
+              </ul></dd>
+            </div>
+            <div>
+              <dt>자격</dt>
+              <dd><ul>
+                <li>한국임상심리학회 임상심리전문가</li>
+                <li>보건복지부 정신건강임상심리사 1급</li>
+              </ul></dd>
+            </div>
+            <div>
+              <dt>전문가 경력</dt>
+              <dd><ul>
+                <li>마음터심리상담센터 심리검사(심리평가) 전담&nbsp;·&nbsp;협약 책임상담사</li>
+                <li>(전) 분당서울대학교병원 정신건강의학과 임상심리 수련(3년)&nbsp;·&nbsp;수련감독자</li>
+                <li>서울대학교 의대생 심리평가 강의</li>
+                <li>상담센터·정신건강의학과 심리평가 및 해석상담</li>
+              </ul></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="ex-actions">
+          <a class="ex-btn pri" href="https://blog.naver.com/mindplace-center/222970382979" target="_blank" rel="noopener noreferrer">더 알아보기 <span class="ar" aria-hidden="true">↗</span></a>
           <a class="ex-btn sec" href="/reviews/">상담후기 보러가기 <span class="ar" aria-hidden="true">→</span></a>
         </div>
       </article>
